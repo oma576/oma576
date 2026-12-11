@@ -24,6 +24,14 @@ I learn by building: I set up virtual networks and servers, break and fix them, 
 
 `Windows Server 2022` `Active Directory` `Group Policy` `DNS` `DHCP` `NTFS permissions` `PowerShell` `Windows 11`
 
+### 🎫 [IT Help Desk Ticket System](https://github.com/oma576/it-helpdesk-ticket-system)
+*A program that tracks IT support requests from "my printer is broken" to "fixed," the same way a real help desk does.*
+- Python command-line tool to **create, prioritize, assign, search, and resolve** support tickets, with saved data in JSON
+- **Help desk report** showing resolution rate, unassigned tickets, and open workload per technician
+- Input validation, so bad input gets a clear message instead of crashing the program
+
+`Python` `OOP` `JSON` `ticketing` `ITSM workflow`
+
 ### 🚨 [Suricata IDS Home Lab](https://github.com/oma576/suricata-ids-homelab)
 *I built a virtual network with an attacker, a victim, and a security "alarm system," then attacked it to see if the alarm caught it.*
 - Deployed **Suricata** to monitor a 3-VM network (Kali, Metasploitable 2, Ubuntu) in promiscuous mode
