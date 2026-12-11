@@ -7,8 +7,9 @@ I learn by building: I set up virtual networks and servers, break and fix them, 
 - 🎓 **B.A.S. in Information Technology**, Kennesaw State University (expected 2028)
 - 🎓 **A.S. in Cybersecurity**, Chattahoochee Technical College
 - ☁️ **AWS Certified Cloud Practitioner**
-- 🛠️ **IT apprentice at Hacking the Workforce**: support triage, log analysis, incident documentation
-- 🎯 **Targeting:** IT Support / Help Desk · Systems Administrator · Network Administrator / Engineer
+- 📚 **Cisco CCNA** in progress (exam expected March 2027)
+- 🛠️ **Former IT apprentice, Hacking the Workforce** (2024–2026): networking labs, ticket workflows, log analysis
+- 🎯 **Seeking:** Summer 2027 internship in network administration, systems administration, or IT support
 - 📍 Atlanta, GA
 
 ---
